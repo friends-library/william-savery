@@ -55,7 +55,7 @@ and with the following address, viz:
 --
 
 [.signed-section-context-open]
-"`The people called Quakers, in Pennsylvania, New Jersey, etc.,
+The people called Quakers, in Pennsylvania, New Jersey, etc.,
 by their representatives assembled at Philadelphia, the 9th of Ninth month, 1794:
 
 [.salutation]
@@ -380,7 +380,7 @@ and we not thinking it would be best to object to their wishes,
 they appeared very devout,
 and I thought that the melody and softness of their voices in the Indian language,
 and the sweetness and harmony that attended,
-exceeded by far anything of the land I had ever heard among the white people.
+exceeded by far anything of the kind I had ever heard among the white people.
 Being in the midst of the woods,
 the satisfaction of hearing these poor untutored people sing,
 with every appearance of devotion, their Maker`'s praise,
@@ -389,7 +389,7 @@ conspired to make it a solemn meeting, long to be remembered by me.
 We left them in much love and sympathy,
 rejoicing in the midst of the wilderness that the Lord is indeed everywhere.
 
-"`13th. Eliminating on the state of the Oneida Indians,
+"`13th. Ruminating on the state of the Oneida Indians,
 who are said to be more civilized and better instructed in religion than any others,
 it is natural to inquire what influence it has had on their manners and morals, which,
 from anything I can discover, has yet been very small.
@@ -517,7 +517,7 @@ informing Friends of the request of the Indians,
 that they should attend the treaty.
 He then opened the business, which more particularly occasioned their present visit.
 This was to answer a request made to them a year or two past by Friends at Philadelphia,
-that they might make inquiry after the Indiana, or their descendants,
+that they might make inquiry after the Indians, or their descendants,
 who formerly lived about Hopewell, in Virginia.^
 footnote:[Some members of the Society of Friends had
 purchased and settled upon lands about Hopewell,
@@ -534,7 +534,7 @@ as true Christian principles would dictate.]
 He said that they had conferred together on the subject several times,
 and believed they had come to the knowledge of the original owners of that land,
 two of whom, ancient men, were now present,
-who said their people were once settled about Coneslogo,
+who said their people were once settled about Conestogo,
 and that they remembered well the state of matters respecting the land in question:
 they had no doubt those two ancient men could clear up the matter to our satisfaction,
 at a future opportunity, and would retire for the present.
@@ -776,7 +776,7 @@ Captain Brandt sends his compliments to the chiefs at Canandaigua, and says,
 you remember what we agreed on last year, and the line we then marked out:
 If this line is complied with, peace will take place;
 and he desires us to mention this at Canandaigua; after the council at Canada is over,
-it Is my earnest desire you will immediately come to Buffalo-creek,
+it is my earnest desire you will immediately come to Buffalo-creek,
 and bring General Chapin with you--I will wait here till you return.
 
 "`Colonel Pickering rose and said,
@@ -878,7 +878,7 @@ The Indians appear cautious of letting out the particulars,
 probably from the fear that they may operate to their
 disadvantage at this critical juncture of the treaty;
 and the accounts being very various, nothing can be clearly ascertained.
-Sagareesa, chief of the Tuscoraras, and several others of his nation,
+Sagareesa, chief of the Tuscaroras, and several others of his nation,
 spent most of the afternoon with us; a half-Indian who lives with them, interpreted,
 and the conference was to satisfaction.
 We endeavored to obtain a correct account of the numbers remaining in the Six Nations,
@@ -1024,7 +1024,7 @@ The commissioner observed that the four mile path on the side of the inlet,
 between Lake Erie and Lake Ontario, was ceded to our predecessors, the British,
 in the days of Sir William Johnson; yet,
 that the Indians shall have the right of hunting on these lands,
-as well as on all those coded at the treaty of Fort Stanwix;
+as well as on all those ceded at the treaty of Fort Stanwix;
 and on all other lands ceded by them since the peace;
 and their settlements thereon shall remain undisturbed: and also,
 that in addition to the annuity of fifteen hundred
@@ -1348,7 +1348,7 @@ obliged to flee from their persecutions.
 
 "`4th. Sagareesa and Captain William Printup, a chief and warrior of the Tuscaroras,
 with an interpreter, visited us, to converse about the Hopewell lands,
-appearing to have no doubt that the Tuscaroraa were the original proprietors.
+appearing to have no doubt that the Tuscaroras were the original proprietors.
 Colonel Pickering came to our lodgings,
 to read the proposed articles which were to conclude the treaty, the signing of which,
 as witnesses, if we were called upon to do it, had, for several days,
@@ -1370,7 +1370,7 @@ the remaining rust in the chain of friendship.
 
 "`Brothers,--Now we are conversing together, in order to make the chain bright.
 When we told you what would give us satisfaction,
-you proposed reserving the piece of land, between Cayuga and Buffalocreek,
+you proposed reserving the piece of land, between Cayuga and Buffalo-creek,
 for building houses, etc., but we apprehend, you would not only build houses, but towns.
 You told us, these houses would be for the accommodation of travellers in winter,
 as they cannot go by water in that season,
@@ -1517,7 +1517,7 @@ The chiefs and warriors were engaged till three o`'clock with the commissioner,
 and agreed on all the articles of treaty to be engrossed on parchment,
 and signed tomorrow.
 At four o`'clock, we met Cornplanter, Red Jacket, Scanadoe, Nicholas, a Tuscarora,
-Twenty Canoes, two ancient Conestogoes, Captain Printup, Sagareesu, Myers Paterson,
+Twenty Canoes, two ancient Conestogoes, Captain Printup, Sagareesa, Myers Paterson,
 a half white man who lives with the Tuscaroras,
 and several other chiefs at General Chapin`'s, to determine about the Hopewell land;
 examined maps and conversed with them on the subject, which resulted in the opinion,
@@ -1760,7 +1760,7 @@ we wish you would come forward and sign the articles:
 as you are a people who are desirous of promoting peace,
 and these writings are for that purpose, we hope you will have no objection,
 but all come forward and put your names to them,
-and this would he a great satisfaction to us.`"
+and this would be a great satisfaction to us.`"
 
 Immediately after this speech, the treaty being concluded,
 and the council having broken up, our friends took their leave and set out for home.
@@ -1815,7 +1815,7 @@ There being no house for about twenty-four miles ahead,
 we were under the necessity of lodging in a poor hovel, where there were already a man,
 his wife, and seven children.
 We laid our blankets on a bark floor, and endeavored to get some rest,
-but the cold pinched as to such a degree, that we had but little repose.
+but the cold pinched us to such a degree, that we had but little repose.
 We were all affected with an addition to our colds; this is hard travelling and living,
 and it is a mercy that we are preserved as well as we are.
 
